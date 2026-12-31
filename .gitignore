@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+parser_output/
+.DS_Store
+Thumbs.db
+*.tar
+*.tar.gz
+*.db
+*.db-wal
+*.db-shm

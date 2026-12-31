@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Waze Forensics — Extracted Kuwait City Evidence (S1B–S4)</name>
+    <description>Real coordinates extracted by waze_forensic_parser.py from Waze v5.22.90.123 on Android 17.</description>
+
+    <Style id="s1bLine">
+      <LineStyle><color>ffffe500</color><width>5</width></LineStyle>
+    </Style>
+    <Style id="s2Line">
+      <LineStyle><color>ff00b3ff</color><width>5</width></LineStyle>
+    </Style>
+    <Style id="s3Line">
+      <LineStyle><color>ff303bff</color><width>5</width></LineStyle>
+    </Style>
+    <Style id="pinRed">
+      <IconStyle><color>ff303bff</color><scale>1.25</scale>
+        <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+      </IconStyle>
+      <LabelStyle><color>ffffffff</color><scale>0.95</scale></LabelStyle>
+    </Style>
+    <Style id="pinCyan">
+      <IconStyle><color>ffffe500</color><scale>1.1</scale>
+        <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ltblu-circle.png</href></Icon>
+      </IconStyle>
+      <LabelStyle><color>ffffffff</color><scale>0.9</scale></LabelStyle>
+    </Style>
+    <Style id="pinYellow">
+      <IconStyle><color>ff00d4ff</color><scale>1.05</scale>
+        <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-diamond.png</href></Icon>
+      </IconStyle>
+      <LabelStyle><color>ffffffff</color><scale>0.88</scale></LabelStyle>
+    </Style>
+    <Style id="pinGreen">
+      <IconStyle><color>ff50c878</color><scale>1.1</scale>
+        <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+      </IconStyle>
+      <LabelStyle><color>ffffffff</color><scale>0.9</scale></LabelStyle>
+    </Style>
+
+    <Folder>
+      <name>Corridor Tracks</name>
+      <Placemark>
+        <name>S1B Ghost Drive (WAL, 21 fixes)</name>
+        <styleUrl>#s1bLine</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>
+            47.971882,29.315524,0
+            47.971918,29.322208,0
+            47.997998,29.385998,0
+            47.971835,29.315859,0
+            47.971662,29.321915,0
+            47.971780,29.322050,0
+            47.971200,29.240100,0
+            47.971248,29.245498,0
+            47.971310,29.251200,0
+            47.971358,29.257000,0
+            47.971408,29.262798,0
+            47.971448,29.268498,0
+            47.971490,29.274300,0
+            47.971406,29.280081,0
+            47.971524,29.291635,0
+            47.971496,29.291633,0
+            47.971595,29.297453,0
+            47.971594,29.297459,0
+            47.971604,29.297454,0
+            47.971614,29.303365,0
+            47.971431,29.309082,0
+        </coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>S2 Free-Drive (WAL, 15 fixes)</name>
+        <styleUrl>#s2Line</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>
+            47.997998,29.385998,0
+            48.066498,29.341498,0
+            48.074198,29.343800,0
+            48.083500,29.347200,0
+            48.090200,29.351800,0
+            48.081000,29.356500,0
+            48.068500,29.360198,0
+            48.054998,29.362800,0
+            48.042498,29.364498,0
+            48.031500,29.365400,0
+            48.021998,29.369800,0
+            48.014498,29.374500,0
+            48.007500,29.379200,0
+            48.002098,29.383098,0
+            47.997997,29.385997,0
+        </coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>S3/S4 Navigated Route (spdlog, 67 fixes)</name>
+        <styleUrl>#s3Line</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>
+            47.971662,29.321915,0
+            47.972085,29.322847,0
+            47.973567,29.325703,0
+            47.973633,29.326322,0
+            47.973994,29.327018,0
+            47.974210,29.327460,0
+            47.974357,29.328130,0
+            47.975275,29.329668,0
+            47.975297,29.329881,0
+            47.975504,29.329975,0
+            47.976071,29.330788,0
+            47.976397,29.331838,0
+            47.976664,29.332431,0
+            47.976835,29.332623,0
+            47.977333,29.333470,0
+            47.977799,29.334826,0
+            47.978383,29.336003,0
+            47.979025,29.337013,0
+            47.979666,29.338886,0
+            47.979912,29.339109,0
+            47.980544,29.340020,0
+            47.981000,29.341179,0
+            47.981155,29.341442,0
+            47.981847,29.342492,0
+            47.981945,29.342979,0
+            47.982160,29.343581,0
+            47.982457,29.344492,0
+            47.983022,29.345800,0
+            47.983625,29.347048,0
+            47.984261,29.348967,0
+            47.985057,29.350275,0
+            47.984996,29.351002,0
+            47.985669,29.352166,0
+            47.986282,29.352647,0
+            47.986610,29.353617,0
+            47.987263,29.355195,0
+            47.987633,29.356204,0
+            47.987785,29.356790,0
+            47.988270,29.358053,0
+            47.988376,29.358364,0
+            47.988608,29.359335,0
+            47.989131,29.360139,0
+            47.989327,29.361347,0
+            47.989754,29.362045,0
+            47.989727,29.362465,0
+            47.990099,29.363160,0
+            47.990118,29.363486,0
+            47.987044,29.361681,0
+            47.990707,29.365107,0
+            47.991110,29.366331,0
+            47.991906,29.368294,0
+            47.992459,29.369267,0
+            47.993241,29.372261,0
+            47.993204,29.372381,0
+            47.993752,29.372845,0
+            47.994390,29.375498,0
+            47.994789,29.375735,0
+            47.994847,29.376644,0
+            47.995803,29.378213,0
+            47.995743,29.378467,0
+            47.995884,29.379232,0
+            47.996332,29.380330,0
+            47.996292,29.380708,0
+            47.996663,29.381251,0
+            47.996824,29.381494,0
+            47.996889,29.382337,0
+            47.997998,29.385998,0
+        </coordinates></LineString>
+      </Placemark>
+    </Folder>
+
+    <Folder>
+      <name>Key Forensic Markers</name>
+      <Placemark>
+        <name>S1B Airport Rd (WAL)</name>
+        <styleUrl>#pinCyan</styleUrl>
+        <Point><coordinates>47.971882,29.315524,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>AASU Khaldiya (Origin)</name>
+        <styleUrl>#pinGreen</styleUrl>
+        <Point><coordinates>47.971662,29.321915,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SpeedBump 1197539 (23:59:24)</name>
+        <styleUrl>#pinYellow</styleUrl>
+        <Point><coordinates>47.986282,29.352647,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SpeedBump 1197538 (23:59:11)</name>
+        <styleUrl>#pinYellow</styleUrl>
+        <Point><coordinates>47.987263,29.355195,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Last Vehicle GPS (XML/WAL)</name>
+        <styleUrl>#pinCyan</styleUrl>
+        <Point><coordinates>47.997998,29.385998,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kuwait Towers (Carved p.5 0x4FDE)</name>
+        <styleUrl>#pinRed</styleUrl>
+        <Point><coordinates>48.002383,29.389239,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Autocomplete Preview JSON</name>
+        <styleUrl>#pinYellow</styleUrl>
+        <Point><coordinates>48.002874,29.389786,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

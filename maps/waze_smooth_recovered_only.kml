@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Waze Smooth GPX Recovery - Kuwait City (Recovered Only)</name>
+    <description>Real coordinates extracted from Waze v5.22.90.123 waze_config.db-wal on Android 17.</description>
+
+    <Style id="s1bLine">
+      <LineStyle><color>ffffe500</color><width>5</width></LineStyle>
+    </Style>
+    <Style id="s2Line">
+      <LineStyle><color>ff00b3ff</color><width>5</width></LineStyle>
+    </Style>
+    <Style id="s3Line">
+      <LineStyle><color>ff303bff</color><width>5</width></LineStyle>
+    </Style>
+    <Style id="gtLine">
+      <LineStyle><color>bbdddddd</color><width>2</width></LineStyle>
+    </Style>
+    <Style id="pinRed">
+      <IconStyle><color>ff303bff</color><scale>1.25</scale>
+        <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+      </IconStyle>
+      <LabelStyle><color>ffffffff</color><scale>0.95</scale></LabelStyle>
+    </Style>
+    <Style id="pinCyan">
+      <IconStyle><color>ffffe500</color><scale>1.1</scale>
+        <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ltblu-circle.png</href></Icon>
+      </IconStyle>
+      <LabelStyle><color>ffffffff</color><scale>0.9</scale></LabelStyle>
+    </Style>
+    <Style id="pinYellow">
+      <IconStyle><color>ff00d4ff</color><scale>1.05</scale>
+        <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-diamond.png</href></Icon>
+      </IconStyle>
+      <LabelStyle><color>ffffffff</color><scale>0.88</scale></LabelStyle>
+    </Style>
+    <Style id="pinGreen">
+      <IconStyle><color>ff50c878</color><scale>1.1</scale>
+        <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+      </IconStyle>
+      <LabelStyle><color>ffffffff</color><scale>0.9</scale></LabelStyle>
+    </Style>
+
+    <Folder>
+      <name>Recovered Waze WAL Tracks</name>
+      <Placemark>
+        <name>S3 Active Nav (WAL LocationPosition) (52 pts)</name>
+        <styleUrl>#s3Line</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>
+            47.995762,29.370807,0
+            47.995873,29.371245,0
+            47.995987,29.371683,0
+            47.996098,29.372123,0
+            47.996212,29.372562,0
+            47.996323,29.373002,0
+            47.996435,29.373440,0
+            47.996548,29.373878,0
+            47.996655,29.374318,0
+            47.996760,29.374758,0
+            47.996868,29.375198,0
+            47.996973,29.375640,0
+            47.997078,29.376080,0
+            47.997190,29.376518,0
+            47.997288,29.376960,0
+            47.997362,29.377403,0
+            47.997422,29.377852,0
+            47.997477,29.378298,0
+            47.997512,29.378747,0
+            47.997560,29.379193,0
+            47.997537,29.379642,0
+            47.997492,29.380090,0
+            47.997532,29.380527,0
+            47.997827,29.380883,0
+            47.998282,29.381090,0
+            47.998763,29.381247,0
+            47.999227,29.381443,0
+            47.999690,29.381643,0
+            48.000173,29.381795,0
+            48.000663,29.381940,0
+            48.001160,29.382058,0
+            48.001670,29.382122,0
+            48.002183,29.382175,0
+            48.002697,29.382223,0
+            48.002907,29.382483,0
+            48.002852,29.382930,0
+            48.002795,29.383377,0
+            48.002740,29.383825,0
+            48.002682,29.384272,0
+            48.002623,29.384717,0
+            48.002563,29.385165,0
+            48.002507,29.385612,0
+            48.002437,29.386057,0
+            48.002368,29.386502,0
+            48.002298,29.386948,0
+            48.002228,29.387393,0
+            48.002188,29.387842,0
+            48.002138,29.388290,0
+            48.002113,29.388735,0
+            48.002443,29.389068,0
+            48.002415,29.389208,0
+        </coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>S3 Active Nav (WAL LocationPosition) (52 pts) (point)</name>
+        <styleUrl>#pinRed</styleUrl>
+        <Point><coordinates>47.974190,29.321050,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S2 Open-Map Free-Drive (WAL) (81 pts)</name>
+        <styleUrl>#s2Line</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>
+            48.003752,29.378141,0
+            48.003754,29.378142,0
+            48.003698,29.378265,0
+            48.003663,29.378350,0
+            48.003665,29.378355,0
+            48.003665,29.378356,0
+            48.003454,29.378999,0
+            48.003384,29.379216,0
+            48.003383,29.379216,0
+            48.003325,29.379398,0
+            48.003180,29.380099,0
+            48.003179,29.380099,0
+            48.003174,29.380135,0
+            48.003150,29.380240,0
+            48.003149,29.380242,0
+            48.003154,29.380245,0
+            48.003152,29.380246,0
+            48.002970,29.381657,0
+            48.002320,29.382339,0
+            48.000708,29.382120,0
+            48.000708,29.382119,0
+            48.000457,29.382058,0
+            48.000374,29.382037,0
+            48.000373,29.382037,0
+            48.000201,29.381995,0
+            47.999490,29.381746,0
+            47.999250,29.381652,0
+            47.998547,29.381378,0
+            47.998468,29.381347,0
+            47.998308,29.381285,0
+            47.998307,29.381286,0
+            47.997570,29.381126,0
+            47.996805,29.381065,0
+            47.996805,29.381058,0
+            47.996546,29.381042,0
+            47.996546,29.381044,0
+            47.996456,29.381039,0
+            47.996455,29.381039,0
+            47.995269,29.381243,0
+            47.995082,29.381320,0
+            47.995081,29.381320,0
+            47.994953,29.381302,0
+            47.994219,29.381492,0
+            47.994137,29.381698,0
+            47.994123,29.381783,0
+            47.994119,29.381784,0
+            47.994159,29.381908,0
+            47.994352,29.382586,0
+            47.994354,29.382586,0
+            47.994373,29.382659,0
+            47.994375,29.382659,0
+            47.994413,29.382814,0
+            47.994489,29.383364,0
+            47.994492,29.383364,0
+            47.994503,29.384137,0
+            47.994501,29.384137,0
+            47.994470,29.384352,0
+            47.994469,29.384352,0
+            47.994445,29.384425,0
+            47.994559,29.385256,0
+            47.994815,29.386202,0
+            47.994816,29.386202,0
+            47.994897,29.386341,0
+            47.995153,29.386318,0
+            47.995153,29.386319,0
+            47.995181,29.386305,0
+            47.996047,29.386591,0
+            47.996271,29.386701,0
+            47.996347,29.386738,0
+            47.996399,29.386764,0
+            47.996400,29.386764,0
+            47.997226,29.386432,0
+            47.997487,29.386498,0
+            47.997565,29.386532,0
+            47.997692,29.386588,0
+            47.997694,29.386589,0
+            47.998421,29.386212,0
+            47.998401,29.386220,0
+            47.998401,29.386221,0
+            47.998384,29.386231,0
+        </coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>S2 Open-Map Free-Drive (WAL) (81 pts) (point)</name>
+        <styleUrl>#pinYellow</styleUrl>
+        <Point><coordinates>48.026677,29.357350,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S1B Background Ghost Drive (WAL) (2 pts)</name>
+        <styleUrl>#s1bLine</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>
+            47.971618,29.240667,0
+            47.971623,29.240665,0
+        </coordinates></LineString>
+      </Placemark>
+    </Folder>
+
+    <Folder>
+      <name>Key Landmarks</name>
+      <Placemark>
+        <name>AASU Khaldiya (S3 Start)</name>
+        <styleUrl>#pinCyan</styleUrl>
+        <Point><coordinates>47.971700,29.321900,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kuwait Towers (S3 Arrival)</name>
+        <styleUrl>#pinRed</styleUrl>
+        <Point><coordinates>48.002383,29.389239,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Salmiya Coast (S2 Start)</name>
+        <styleUrl>#pinCyan</styleUrl>
+        <Point><coordinates>48.066500,29.341500,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kuwait Intl Airport (S1B Start)</name>
+        <styleUrl>#pinCyan</styleUrl>
+        <Point><coordinates>47.971300,29.240100,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

@@ -1,0 +1,110 @@
+{
+  "s3_wal_LocationPosition": {
+    "label": "s3_wal_LocationPosition",
+    "count": 52,
+    "osrm_km": 10.146,
+    "recovered_km": 8.36,
+    "median_gap_m": 50.0,
+    "max_gap_m": 5914.6,
+    "median_err_m": 0.1,
+    "mean_err_m": 0.1,
+    "max_err_m": 0.2
+  },
+  "s3_wal_GPSPosition": {
+    "label": "s3_wal_GPSPosition",
+    "count": 51,
+    "osrm_km": 10.146,
+    "recovered_km": 8.39,
+    "median_gap_m": 25.1,
+    "max_gap_m": 5971.3,
+    "median_err_m": 4.3,
+    "mean_err_m": 3.4,
+    "max_err_m": 6.9
+  },
+  "s3_wal_ORIG_GPSPosition": {
+    "label": "s3_wal_ORIG_GPSPosition",
+    "count": 1,
+    "osrm_km": 10.146
+  },
+  "s3_spdlog": {
+    "label": "s3_spdlog",
+    "count": 4,
+    "osrm_km": 10.146,
+    "recovered_km": 8.82,
+    "median_gap_m": 992.6,
+    "max_gap_m": 7341.7,
+    "median_err_m": 17.3,
+    "mean_err_m": 47.0,
+    "max_err_m": 161.1
+  },
+  "s2_wal_LocationPosition": {
+    "label": "s2_wal_LocationPosition",
+    "count": 6,
+    "osrm_km": 10.344,
+    "recovered_km": 3.41,
+    "median_gap_m": 50.0,
+    "max_gap_m": 3205.8,
+    "median_err_m": 0.1,
+    "mean_err_m": 0.1,
+    "max_err_m": 0.1
+  },
+  "s2_wal_GPSPosition": {
+    "label": "s2_wal_GPSPosition",
+    "count": 81,
+    "osrm_km": 10.344,
+    "recovered_km": 5.45,
+    "median_gap_m": 11.9,
+    "max_gap_m": 3206.2,
+    "median_err_m": 3.2,
+    "mean_err_m": 3.7,
+    "max_err_m": 11.7
+  },
+  "s2_wal_ORIG_GPSPosition": {
+    "label": "s2_wal_ORIG_GPSPosition",
+    "count": 0,
+    "osrm_km": 10.344
+  },
+  "s2_spdlog": {
+    "label": "s2_spdlog",
+    "count": 2,
+    "osrm_km": 10.344,
+    "recovered_km": 3.07,
+    "median_gap_m": 3071.8,
+    "max_gap_m": 3071.8,
+    "median_err_m": 22.7,
+    "mean_err_m": 11.4,
+    "max_err_m": 22.7
+  },
+  "s1b_wal_LocationPosition": {
+    "label": "s1b_wal_LocationPosition",
+    "count": 0,
+    "osrm_km": 13.22
+  },
+  "s1b_wal_GPSPosition": {
+    "label": "s1b_wal_GPSPosition",
+    "count": 2,
+    "osrm_km": 13.22,
+    "recovered_km": 0.0,
+    "median_gap_m": 0.5,
+    "max_gap_m": 0.5,
+    "median_err_m": 0.5,
+    "mean_err_m": 0.3,
+    "max_err_m": 0.5
+  },
+  "s1b_wal_ORIG_GPSPosition": {
+    "label": "s1b_wal_ORIG_GPSPosition",
+    "count": 0,
+    "osrm_km": 13.22
+  },
+  "s1b_spdlog": {
+    "label": "s1b_spdlog",
+    "count": 6,
+    "osrm_km": 13.22,
+    "recovered_km": 3.41,
+    "median_gap_m": 716.2,
+    "max_gap_m": 1075.9,
+    "median_err_m": 36.3,
+    "mean_err_m": 48.0,
+    "max_err_m": 161.1
+  }
+}
