@@ -31,7 +31,7 @@ All interactive satellite maps and downloadable KML 2.2 files are hosted here so
 
 | Map | Interactive Google Earth Web | Local KML File | What It Shows |
 | :--- | :---: | :--- | :--- |
-| **Road-Snapped OSRM Validation (Fig. 9)** | [Open in Google Earth Web](https://earth.google.com/earth/d/1QSMGw0sa_VysiOqcd0_LadpzyAVjfBZ4?usp=sharing) | [`maps/waze_smooth_all_scenarios.kml`](maps/waze_smooth_all_scenarios.kml) | Curved `waze_config.db-wal` tracks (`S3: 52 pts, 0.1 m median err.`; `S2: 81 pts, 3.2 m err.`; `S1B: 2 WAL + 3 dumpsys`) with OSRM road ground truth |
+| **Road-Snapped OSRM Validation (Fig. 9)** | [Open in Google Earth Web](https://earth.google.com/earth/d/10S_VbPzvL2hJe9gu2dTuF-9qTvdUO6EX?usp=sharing) | [`maps/waze_smooth_all_scenarios.kml`](maps/waze_smooth_all_scenarios.kml) | High-contrast curved `waze_config.db-wal` tracks (`S3: 52 pts, 0.1 m median err.`; `S2: 81 pts, 3.2 m err.`; `S1B: 2 WAL + 3 dumpsys`) drawn atop color-coded OSRM road ground truth |
 | **Road-Snapped Recovered Only** | — | [`maps/waze_smooth_recovered_only.kml`](maps/waze_smooth_recovered_only.kml) | Recovered curved WAL tracks and landmarks without ground-truth road overlays |
 | **Original Multi-Scenario Corridor (S1B–S4)** | [Open in Google Earth Web](https://earth.google.com/earth/d/15YNJZ92aQpL5p0x54VG2zD4zJSYv1-qh?usp=sharing) | [`maps/waze_kuwait_all_scenarios.kml`](maps/waze_kuwait_all_scenarios.kml) | Kuwait City corridor (`S1B`, `S2`, `S3/S4`), speed-bump pins, carved destination, and `Last Vehicle GPS` |
 
