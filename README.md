@@ -2,7 +2,7 @@
 
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Dependencies: None](https://img.shields.io/badge/Dependencies-Standard%20Library%20Only-1B4F72)](#quickstart)
-[![Mode: Read-Only](https://img.shields.io/badge/Mode-Read--Only-2E7D32)](#forensic-soundness--ethics)
+[![Mode: Read-Only](https://img.shields.io/badge/Mode-Read--Only-2E7D32)](#ethics-dual-use-risks--lawful-authorization)
 [![Target: Waze v5.22+](https://img.shields.io/badge/Waze-v5.22%2B%20(Android)-33CCFF?logo=waze&logoColor=white)](#five-layer-storage-architecture)
 [![License: MIT](https://img.shields.io/badge/License-MIT-slate)](LICENSE)
 
@@ -10,6 +10,8 @@ Zero-dependency **Python 3.11+** read-only forensic parser (`waze_forensic_parse
 
 > **Companion artifact repository for:**  
 > **Faysal Alibrahim** and **Dr. Gandeva Bayu Satrya**, *"The Illusion of Waze Privacy: De-Anti-Forensic Recovery and Multi-Layer Reconstruction of Movement on Android,"* College of Computer and Systems Engineering, Abdullah Al Salem University, Kuwait, 2026.
+
+> **Ethics & Authorized Use:** Strictly read-only, offline analysis tool for **authorized forensic investigations** (legal authority or documented owner consent) and defensive academic research only. It does **not** bypass Android lock screens, File-Based Encryption, or sandbox permissions. See [`ETHICS.md`](ETHICS.md) for dual-use risk safeguards, responsible disclosure posture, and defensive user privacy guidance.
 
 ---
 
@@ -185,17 +187,21 @@ waze-android-forensics/
 │   └── waze_kuwait_all_scenarios.kml        # Multi-scenario Kuwait corridor KML
 ├── samples/
 │   └── sample_smooth_metrics.json           # Road-error & spacing benchmark metrics
+├── ETHICS.md                                # Dual-use, authorization & disclosure policy
 ├── LICENSE                                  # MIT License
 └── README.md
 ```
 
 ---
 
-## Forensic Soundness & Ethics
+## Ethics, Dual-Use Risks & Lawful Authorization
 
-- Strictly **read-only** analysis on extracted files (`?immutable=1` for base SQLite files; isolated temporary copies for WAL replay).
-- Does **not** bypass Android security controls, lock screens, or File-Based Encryption.
-- All sample coordinates originate from controlled, scripted emulator drives in Kuwait City and contain no personal user data. Physical device validation outputs contain zero raw coordinates and zero device serial numbers.
+Full policy details are documented in [`ETHICS.md`](ETHICS.md). Key commitments:
+
+- **Lawful Authorization & Read-Only Boundary:** Intended exclusively for authorized forensic examinations (valid legal authority or documented owner consent) and defensive academic research. Opens base SQLite databases with `?immutable=1`, replays `-wal` files only on isolated temporary copies, and does **not** bypass Android lock screens, File-Based Encryption (FBE), SELinux, or app sandbox permissions.
+- **Dual-Use Risk Acknowledgment & Defensive User Privacy Guidance:** Recovering cleared location history creates potential misuse risks (such as covert tracking or stalking on unlocked/rooted devices). Standard non-root Android isolation remains intact (`uid=2000` returns `EACCES`, `ALLOW_BACKUP` and `DEBUGGABLE` are absent, `0` `logcat` leaks). Users protecting their own privacy should note that *Invisible Mode* hides social visibility only and *Clear Cache* leaves all five layers intact; genuine local removal requires **Force Stop**, revoking **"Allow all the time"** background location, and running **Clear Storage** (or **Uninstall**), while noting that OS `usagestats` retains aggregate launch counts.
+- **Responsible Disclosure & Platform Scope:** The analyzed remnants stem from documented SQLite (`secure_delete=OFF`, WAL journaling), crash-recovery XML, and `spdlog` ring-buffer behaviors rather than a remote exploit. Defensive engineering recommendations include enabling `PRAGMA secure_delete=ON`, running `TRUNCATE` WAL checkpoints on explicit history deletion, and clarifying *Invisible Mode* vs. local erasure in UI copy.
+- **Synthetic Data & Sanitization Attestation:** All emulator drives used controlled synthetic routes in Kuwait City and disposable lab accounts (zero third-party or human-subjects data). Physical device checks on the author-owned retail Infinix Smart 10 were read-only and non-root, with zero raw GPS coordinates, serial numbers, IMEIs, or personal identifiers published.
 
 ---
 

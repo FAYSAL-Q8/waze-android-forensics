@@ -19,6 +19,13 @@ Capabilities:
      - waze_forensic_report.json   (structured forensic report)
      - waze_recovered_route.geojson (GIS standard route & pins)
      - waze_recovered_evidence.kml (Google Earth Pro / Web multi-folder visual evidence map)
+
+Ethics & Authorized Use:
+  This tool performs strictly offline, read-only analysis on pre-acquired working copies
+  of /data/user/0/com.waze. It does not bypass Android lock screens, File-Based Encryption,
+  or sandbox permissions. Use only for lawfully authorized forensic investigations,
+  documented owner-consented devices, or defensive academic research. See ETHICS.md for
+  dual-use risk mitigation and defensive user privacy guidance.
 """
 
 from __future__ import annotations
@@ -694,7 +701,15 @@ def parse_waze_sandbox(com_waze_dir: Path, out_dir: Path) -> dict:
 
 def main() -> None:
     ap = argparse.ArgumentParser(
-        description="Multi-Layer Waze (v5.22+) Forensic Parser & Google Earth KML Exporter (v2.1)"
+        description="Multi-Layer Waze (v5.22+) Forensic Parser & Google Earth KML Exporter (v2.1)",
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+        epilog=(
+            "Authorized & Read-Only Use Notice:\n"
+            "  For lawfully authorized forensic investigations, owner-consented devices,\n"
+            "  or defensive academic research only. Operates strictly offline/read-only on\n"
+            "  pre-acquired sandbox copies and does not bypass OS locks, FBE, or permissions.\n"
+            "  See ETHICS.md for dual-use safeguards and defensive user privacy guidance."
+        ),
     )
     ap.add_argument(
         "--sandbox",
